@@ -1,137 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shubham Kumar Singh | B.Tech IT student and web developer</title>
-  <meta name="description" content="Personal page of Shubham Kumar Singh, a first-year B.Tech Information Technology student at NIET, Greater Noida. Web apps, C programming and Firebase projects.">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Page</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <h2>Shubham</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-  <header class="site-header">
-    <a class="brand" href="#top">Shubham Kumar Singh</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main id="main">
-
-    <section class="hero" id="top">
-      <h1>Shubham Kumar Singh</h1>
-      <p class="lead">First-year B.Tech IT student at NIET, Greater Noida. I build small web apps and write C.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#projects">See my projects</a>
-        <a class="btn" href="#contact">Get in touch</a>
-      </div>
+    <section id="home" class="home">
+        <h1>Hello, I'm Shubham Kumar Singh</h1>
+        <h3>Welcome to My Personal Website</h3>
+        <p>I am a college student interested in technology
+        and learning new skills.</p>
+        <a href="#about" class="btn">Know More</a>
     </section>
 
     <section id="about">
-      <h2>About</h2>
-      <div class="about-grid">
-        <p>
-          I'm studying Information Technology and learning by making things that work.
-          So far that means a lost-and-found app for my campus, a tracker for my
-          DSA roadmap, and an encryption tool written in C for a class project.
-          I like building something small, breaking it, and fixing it until it holds.
-        </p>
-        <dl class="facts">
-          <div><dt>Course</dt><dd>B.Tech, Information Technology</dd></div>
-          <div><dt>College</dt><dd>NIET, Greater Noida</dd></div>
-          <div><dt>Batch</dt><dd>2026 to 2030</dd></div>
-          <div><dt>Now</dt><dd>Semester 1</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <ul class="project-list">
-
-        <li class="project">
-          <h3>Campus Lost &amp; Found</h3>
-          <p>A web app where students report items they have lost or found on campus, so owners and finders can connect. Sign-in and data storage run on Firebase.</p>
-          <p class="stack">HTML, CSS, JavaScript, Firebase Auth, Firestore</p>
-          <!-- Replace # with your live link or repository -->
-          <p class="links"><a href="#">Live site</a> <a href="#">Source code</a></p>
-        </li>
-
-        <li class="project">
-          <h3>DSA Study Tracker</h3>
-          <p>A tracker for working through a data structures and algorithms roadmap, with progress that syncs in real time across devices.</p>
-          <p class="stack">HTML, CSS, JavaScript, Firebase Hosting, Firestore</p>
-          <p class="links"><a href="#">Live site</a> <a href="#">Source code</a></p>
-        </li>
-
-        <li class="project">
-          <h3>Encryption and Decryption Tool</h3>
-          <p>A C program that scrambles text with a key and turns it back again. Built for the C Programming project-based learning course.</p>
-          <p class="stack">C</p>
-          <p class="links"><a href="#">Source code</a></p>
-        </li>
-
-      </ul>
+        <h2>About Me</h2>
+        <p>My name is Shubham Kumar Singh.
+        I am a B.Tech IT student.
+        I enjoy learning programming, web development
+        and exploring new technologies.</p>
     </section>
 
     <section id="skills">
-      <h2>Skills</h2>
-      <div class="skill-groups">
-        <div>
-          <h3>Languages</h3>
-          <ul>
-            <li>C</li>
-            <li>JavaScript</li>
-            <li>HTML</li>
-            <li>CSS</li>
-          </ul>
+        <h2>My Skills</h2>
+        <div class="skills">
+            <div>HTML</div>
+            <div>CSS</div>
+            <div>C Programming</div>
+            <div>Java</div>
         </div>
-        <div>
-          <h3>Tools</h3>
-          <ul>
-            <li>Firebase (Auth, Firestore, Hosting)</li>
-            <li>Git and GitHub</li>
-            <li>VS Code</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Learning</h3>
-          <ul>
-            <li>Data structures and algorithms</li>
-            <li>Responsive layouts</li>
-            <li>Database design</li>
-          </ul>
-        </div>
-      </div>
     </section>
 
     <section id="contact">
-      <h2>Contact</h2>
-      <p class="contact-intro">Want to work on something together, or have feedback on a project? Write to me.</p>
-      <ul class="contact-list">
-        <!-- Replace each placeholder with your real details -->
-        <li><span>Email</span> <a href="mailto:your-email@example.com">your-email@example.com</a></li>
-        <li><span>GitHub</span> <a href="https://github.com/your-username">github.com/your-username</a></li>
-        <li><span>LinkedIn</span> <a href="https://www.linkedin.com/in/your-username">linkedin.com/in/your-username</a></li>
-      </ul>
+        <h2>Contact Me</h2>
+        <p>Email: your-email@example.com</p>
+        <p>Location: India</p>
     </section>
 
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 Shubham Kumar Singh</p>
-  </footer>
+    <footer>
+        <p>© 2026 Shubham Kumar Singh | My Personal Website</p>
+    </footer>
 
 </body>
 </html>
